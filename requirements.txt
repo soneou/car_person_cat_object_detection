@@ -1,0 +1,10 @@
+fiftyone
+ultralytics
+streamlit
+opencv-python
+pillow
+pyyaml
+imageio
+imageio-ffmpeg
+numpy
+matplotlib

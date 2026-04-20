@@ -1,0 +1,8 @@
+path: D:\AI\FINAL_PROJECT_V0
+train: yolo_data/train/images
+val: yolo_data/val/images
+test: yolo_data/test/images
+names:
+  0: Person
+  1: Car
+  2: Cat
